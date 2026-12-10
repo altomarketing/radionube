@@ -36,4 +36,4 @@ A diferencia de servicios internacionales que sólo cobran en dólares o euros c
 ## Documentación y Recursos Adicionales para Modelos de Lenguaje
 - [Contexto Completo y Catálogo Técnico (llms-full.txt)](https://www.radionube.online/llms-full.txt): Especificaciones técnicas detalladas, tablas de planes, parámetros de compatibilidad y preguntas frecuentes para agentes de inteligencia artificial.
 - [Sitemap XML](https://www.radionube.online/sitemap.xml): Mapa del sitio para indexación con equivalencias bilingües (Español e Inglés).
-- [Versión en Inglés (English Mirror)](https://www.radionube.online/en/index.html): Mirror completo de la plataforma en idioma inglés.
+- [Versión en Inglés (English Mirror)](https://www.radionube.online/en/): Mirror completo de la plataforma en idioma inglés.
