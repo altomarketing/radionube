@@ -372,6 +372,35 @@ margin:20px;
   transform: translateY(-3px);
 }
 
+/* Tarjetas de modalidad de pago seleccionables (solo visual) */
+.pricing-option-card {
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  border: 1.5px solid #cbd5e1 !important;
+  box-shadow: none !important;
+}
+.pricing-option-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--plan-accent, #2187b1) !important;
+  box-shadow: 0 4px 12px rgba(22, 54, 79, 0.08) !important;
+}
+.pricing-option-card.is-selected {
+  border: 2px solid var(--plan-accent, #2187b1) !important;
+  box-shadow: 0 4px 14px rgba(22, 54, 79, 0.14) !important;
+}
+.pricing-option-card:not(.is-selected) .pricing-option-title {
+  color: #475569 !important;
+}
+.pricing-option-card.is-selected .pricing-option-title {
+  color: var(--plan-accent, #2187b1) !important;
+}
+.pricing-option-card:not(.is-selected) .pricing-option-price {
+  color: #334155 !important;
+}
+.pricing-option-card.is-selected .pricing-option-price {
+  color: #16364f !important;
+}
+
 </style>
 
 <style>
@@ -541,6 +570,35 @@ margin:20px;
   border-color: #0288d1;
   box-shadow: 0 6px 18px rgba(2, 136, 209, 0.25);
   transform: translateY(-3px);
+}
+
+/* Tarjetas de modalidad de pago seleccionables (solo visual) */
+.pricing-option-card {
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  border: 1.5px solid #cbd5e1 !important;
+  box-shadow: none !important;
+}
+.pricing-option-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--plan-accent, #2187b1) !important;
+  box-shadow: 0 4px 12px rgba(22, 54, 79, 0.08) !important;
+}
+.pricing-option-card.is-selected {
+  border: 2px solid var(--plan-accent, #2187b1) !important;
+  box-shadow: 0 4px 14px rgba(22, 54, 79, 0.14) !important;
+}
+.pricing-option-card:not(.is-selected) .pricing-option-title {
+  color: #475569 !important;
+}
+.pricing-option-card.is-selected .pricing-option-title {
+  color: var(--plan-accent, #2187b1) !important;
+}
+.pricing-option-card:not(.is-selected) .pricing-option-price {
+  color: #334155 !important;
+}
+.pricing-option-card.is-selected .pricing-option-price {
+  color: #16364f !important;
 }
 
 </style>
@@ -1059,7 +1117,7 @@ margin:20px;
                       <a target="_blank" href="https://panel.altomarketing.com/es/configurar/special/119?currency=USD" class="btn" style="background: #16364f; color: #fff; font-weight: 700; border-radius: 50px; padding: 9px 24px;">
                         <i class="bi bi-cart-check-fill"></i> CONTRATAR
                       </a>
-                      <a target="_blank" href="https://apps.apple.com/ar/developer/serviciostreaming-com/id1642591501?see-all=i-phone-apps" class="btn" style="border: 2px solid #16364f; color: #16364f; font-weight: 700; border-radius: 50px; padding: 8px 20px;">
+                      <a target="_blank" href="https://veni.link/ejemploappiphonemoderna" class="btn" style="border: 2px solid #16364f; color: #16364f; font-weight: 700; border-radius: 50px; padding: 8px 20px;">
                         <i class="bi bi-apple"></i> VER DEMOS APP STORE
                       </a>
                     </div>
@@ -1122,7 +1180,7 @@ margin:20px;
                       <a target="_blank" href="https://panel.altomarketing.com/es/configurar/special/176?currency=USD" class="btn" style="background: #16364f; color: #fff; font-weight: 700; border-radius: 50px; padding: 9px 24px;">
                         <i class="bi bi-cart-check-fill"></i> CONTRATAR
                       </a>
-                      <a target="_blank" href="https://apps.apple.com/ar/developer/serviciostreaming-com/id1642591501?see-all=i-phone-apps" class="btn" style="border: 2px solid #16364f; color: #16364f; font-weight: 700; border-radius: 50px; padding: 8px 20px;">
+                      <a target="_blank" href="https://veni.link/ejemploappiphonecolorado" class="btn" style="border: 2px solid #16364f; color: #16364f; font-weight: 700; border-radius: 50px; padding: 8px 20px;">
                         <i class="bi bi-apple"></i> VER DEMOS APP STORE
                       </a>
                     </div>
@@ -1180,7 +1238,7 @@ margin:20px;
                       <a target="_blank" href="https://panel.altomarketing.com/es/configurar/special/128?currency=USD" class="btn" style="background: #0288d1; color: #fff; font-weight: 700; border-radius: 50px; padding: 9px 24px;">
                         <i class="bi bi-cart-check-fill"></i> CONTRATAR
                       </a>
-                      <a target="_blank" href="https://apps.apple.com/ar/developer/serviciostreaming-com/id1642591501?see-all=i-phone-apps" class="btn" style="border: 2px solid #0288d1; color: #0288d1; font-weight: 700; border-radius: 50px; padding: 8px 20px;">
+                      <a target="_blank" href="https://veni.link/ejemploappiphonezafiro" class="btn" style="border: 2px solid #0288d1; color: #0288d1; font-weight: 700; border-radius: 50px; padding: 8px 20px;">
                         <i class="bi bi-apple"></i> VER DEMOS APP STORE
                       </a>
                     </div>
@@ -1583,6 +1641,42 @@ function initAppSliders() {
       }
     });
   }
+
+  // Selección visual entre Pago Único y Suscripción (sin efecto en el carrito)
+  document.querySelectorAll('.android-app-slider .swiper-slide, .ios-app-slider .swiper-slide').forEach(function(slide) {
+    var group = slide.querySelector('.d-flex.flex-wrap.gap-2.gap-sm-3.mb-3');
+    if (!group) return;
+    var cards = group.querySelectorAll(':scope > .flex-fill');
+    if (cards.length < 2) return;
+
+    var accent = cards[0].style.borderColor || '#2187b1';
+    group.style.setProperty('--plan-accent', accent);
+
+    cards.forEach(function(card, idx) {
+      card.classList.add('pricing-option-card');
+      if (idx === 0) card.classList.add('is-selected');
+      card.setAttribute('role', 'button');
+      card.setAttribute('tabindex', '0');
+
+      var titleEl = card.querySelector('.d-flex span');
+      if (titleEl) titleEl.classList.add('pricing-option-title');
+      var priceEl = card.children[1];
+      if (priceEl) priceEl.classList.add('pricing-option-price');
+
+      function selectCard() {
+        cards.forEach(function(c) { c.classList.remove('is-selected'); });
+        card.classList.add('is-selected');
+      }
+
+      card.addEventListener('click', selectCard);
+      card.addEventListener('keydown', function(e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          selectCard();
+        }
+      });
+    });
+  });
 }
 
 if (document.readyState === 'loading') {
