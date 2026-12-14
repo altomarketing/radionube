@@ -119,7 +119,18 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.radionube.online/como-crear-una-radio-por-internet" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.radionube.online/en/how-to-start-an-online-radio-station" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.radionube.online/como-crear-una-radio-por-internet" />
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Guía para Emisoras: Cómo Agregar tu Radio a TuneIn, Radio Garden y Alexa -->
+  <url>
+    <loc>https://www.radionube.online/como-agregar-tu-radio-a-tunein-y-radio-garden</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.radionube.online/como-agregar-tu-radio-a-tunein-y-radio-garden" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.radionube.online/en/how-to-submit-radio-to-tunein-and-radio-garden" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.radionube.online/como-agregar-tu-radio-a-tunein-y-radio-garden" />
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -254,7 +265,18 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.radionube.online/como-crear-una-radio-por-internet" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.radionube.online/en/how-to-start-an-online-radio-station" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.radionube.online/como-crear-una-radio-por-internet" />
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Broadcaster Guide: How to Add Your Radio Station to TuneIn & Radio Garden (EN) -->
+  <url>
+    <loc>https://www.radionube.online/en/how-to-submit-radio-to-tunein-and-radio-garden</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.radionube.online/como-agregar-tu-radio-a-tunein-y-radio-garden" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.radionube.online/en/how-to-submit-radio-to-tunein-and-radio-garden" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.radionube.online/como-agregar-tu-radio-a-tunein-y-radio-garden" />
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>

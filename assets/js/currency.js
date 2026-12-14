@@ -367,24 +367,44 @@
     window.moneda = _activeCurrency;
   }
 
+  // Mapa de slugs traducidos ES <-> EN para guías con URL localizada
+  const TRANSLATED_SLUGS_ES_TO_EN = {
+    '/como-crear-una-radio-por-internet': '/en/how-to-start-an-online-radio-station',
+    '/como-agregar-tu-radio-a-tunein-y-radio-garden': '/en/how-to-submit-radio-to-tunein-and-radio-garden'
+  };
+  const TRANSLATED_SLUGS_EN_TO_ES = {
+    '/en/how-to-start-an-online-radio-station': '/como-crear-una-radio-por-internet',
+    '/en/how-to-submit-radio-to-tunein-and-radio-garden': '/como-agregar-tu-radio-a-tunein-y-radio-garden'
+  };
+
   // Función global para cambiar de idioma
   function switchLanguage(targetLang) {
     const rawPath = window.location.pathname || '/';
     const normalized = rawPath.startsWith('/') ? rawPath : '/' + rawPath;
-    const isCurrentEn = normalized === '/en' || normalized.startsWith('/en/');
+    const hasHtmlExt = normalized.endsWith('.html');
+    const cleanPath = hasHtmlExt ? normalized.slice(0, -5) : normalized;
+    const isCurrentEn = cleanPath === '/en' || cleanPath.startsWith('/en/');
     const search = window.location.search || '';
     const hash = window.location.hash || '';
 
     let newPath = normalized;
     if (targetLang === 'en') {
       if (!isCurrentEn) {
-        newPath = normalized === '/' ? '/en/' : '/en' + normalized;
+        if (TRANSLATED_SLUGS_ES_TO_EN[cleanPath]) {
+          newPath = TRANSLATED_SLUGS_ES_TO_EN[cleanPath] + (hasHtmlExt ? '.html' : '');
+        } else {
+          newPath = normalized === '/' ? '/en/' : '/en' + normalized;
+        }
       }
     } else if (targetLang === 'es') {
       if (isCurrentEn) {
-        newPath = normalized.substring(3);
-        if (!newPath || newPath === '') {
-          newPath = '/';
+        if (TRANSLATED_SLUGS_EN_TO_ES[cleanPath]) {
+          newPath = TRANSLATED_SLUGS_EN_TO_ES[cleanPath] + (hasHtmlExt ? '.html' : '');
+        } else {
+          newPath = normalized.substring(3);
+          if (!newPath || newPath === '') {
+            newPath = '/';
+          }
         }
       }
     }

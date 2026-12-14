@@ -10,6 +10,8 @@
 - [Páginas Web para Emisoras](https://www.radionube.online/webs): Sitios web autoadministrables diseñados específicamente para radios, con reproductor integrado, noticias, grilla de programación, podcasting, integración con redes sociales y optimización SEO.
 - [Planes y Precios](https://www.radionube.online/precios): Estructura de tarifas mensuales y anuales transparentes. Todos los planes cuentan con soporte técnico y activación en minutos.
 - [Comparativa: RadioNube vs Competidores](https://www.radionube.online/comparativa): Análisis frente a Radio.co, RadioKing y BRLOGIC. RadioNube ofrece hasta un 80% de ahorro anual, pago en moneda local sin recargos bancarios extranjeros, inclusión de apps móviles y webs sin costos ocultos, y soporte técnico por WhatsApp y remoto.
+- [Guía: Cómo Crear una Radio por Internet](https://www.radionube.online/como-crear-una-radio-por-internet): Guía paso a paso sobre equipamiento, encoders (BUTT, RadioBOSS, ZaraRadio), AutoDJ en la nube, web y aplicaciones móviles con CarPlay y Android Auto.
+- [Guía: Cómo Agregar tu Radio a TuneIn, Radio Garden y Alexa](https://www.radionube.online/como-agregar-tu-radio-a-tunein-y-radio-garden): Requisitos técnicos de URL directa HTTPS Icecast/Shoutcast, continuidad 24/7 con AutoDJ y portales oficiales de registro en Radio Garden, TuneIn, Streema (Simple Radio), myTuner, OnlineRadioBox y Airable.
 - [Contacto y Soporte](https://www.radionube.online/contacto): Centro de atención técnica, asesoramiento comercial y acceso directo a paneles de cliente (`clientes.radionube.online`) y streaming (`panel.radionube.online`).
 
 ## Características Comunes a Todos los Planes de Radio
