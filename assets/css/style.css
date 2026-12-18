@@ -3304,6 +3304,109 @@ section {
   color: white;
 }
 
+/* Fluid Full-Width Footer Navigation */
+#footer.footer-fluid {
+  background: #16364f;
+  padding-block: 22px 18px;
+}
+
+#footer.footer-fluid .footer-fluid-container {
+  inline-size: 100%;
+  max-inline-size: 100%;
+  padding-inline: 16px;
+  margin-inline: auto;
+}
+
+@media (min-width: 768px) {
+  #footer.footer-fluid .footer-fluid-container {
+    padding-inline-start: clamp(24px, 3vw, 52px);
+    padding-inline-end: clamp(96px, 7vw, 112px);
+  }
+}
+
+#footer.footer-fluid .footer-fluid-nav {
+  display: flex;
+  flex-wrap: wrap;
+  flex-wrap: balance;
+  justify-content: center;
+  align-items: safe center;
+  gap: 10px clamp(10px, 1.1vw, 24px);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  inline-size: 100%;
+}
+
+@media (min-width: 992px) {
+  #footer.footer-fluid .footer-fluid-nav {
+    justify-content: space-between;
+  }
+}
+
+#footer.footer-fluid .footer-fluid-nav li {
+  margin: 0;
+  padding: 0;
+  display: inline-flex;
+}
+
+#footer.footer-fluid .footer-fluid-nav a {
+  color: #ffffff;
+  font-weight: 600;
+  font-size: clamp(0.75rem, 0.52rem + 0.26vw, 0.875rem);
+  letter-spacing: 0.4px;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+#footer.footer-fluid .footer-fluid-nav a.footer-link-accent {
+  color: #6dd5ed;
+  font-weight: 700;
+}
+
+#footer.footer-fluid .footer-fluid-nav a:hover,
+#footer.footer-fluid .footer-fluid-nav a:focus-visible {
+  color: #6dd5ed;
+  opacity: 0.92;
+}
+
+#footer.footer-fluid .footer-bottom-bar {
+  display: flex;
+  flex-direction: column;
+  align-items: safe center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-block-start: 16px;
+  padding-block-start: 14px;
+  border-block-start: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+@media (min-width: 768px) {
+  #footer.footer-fluid .footer-bottom-bar {
+    flex-direction: row;
+  }
+}
+
+#footer.footer-fluid .footer-logo img {
+  display: block;
+  block-size: 46px;
+  inline-size: auto;
+}
+
+#footer.footer-fluid .copyright {
+  padding-block-start: 0;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 0.8125rem;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  #footer.footer-fluid .copyright {
+    text-align: end;
+  }
+}
+
 /* Navbar responsive spacing for dual selectors (Currency & Language) */
 @media (min-width: 992px) and (max-width: 1320px) {
   .navbar a, .navbar a:focus {
